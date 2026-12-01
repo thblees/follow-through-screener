@@ -1,404 +1,404 @@
 {
-  "stand": "28.11.2026 (täglich nach US-Schluss)",
+  "stand": "01.12.2026 (täglich nach US-Schluss)",
   "quelle": "TradingView (auto)",
-  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Materials</b> (+5,5 %). 11 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Materials, Communication Services, Consumer Discretionary.",
+  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Communication Services</b> (+5,8 %). 10 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Communication Services, Materials, Health Care.",
   "sectors": [
     {
       "name": "Technology",
       "etf": "XLK",
-      "week": 0.91,
-      "month": -16.05
+      "week": -1.78,
+      "month": -11.13
     },
     {
       "name": "Industrials",
       "etf": "XLI",
-      "week": 2.89,
-      "month": -2.01
+      "week": 3.11,
+      "month": -1.24
     },
     {
       "name": "Utilities",
       "etf": "XLU",
-      "week": 1.06,
-      "month": 2.1
+      "week": 1.6,
+      "month": 0.28
     },
     {
       "name": "Financials",
       "etf": "XLF",
-      "week": 2.66,
-      "month": 2.36
+      "week": 2.34,
+      "month": -0.56
     },
     {
       "name": "Materials",
       "etf": "XLB",
-      "week": 5.52,
-      "month": 1.42
+      "week": 4.47,
+      "month": -1.16
     },
     {
       "name": "Consumer Discretionary",
       "etf": "XLY",
-      "week": 3.76,
-      "month": 3.99
+      "week": 3.27,
+      "month": 4.7
     },
     {
       "name": "Consumer Staples",
       "etf": "XLP",
       "week": 1.92,
-      "month": 7.23
+      "month": 1.4
     },
     {
       "name": "Real Estate",
       "etf": "XLRE",
-      "week": 2.24,
-      "month": 4.71
+      "week": 1.2,
+      "month": 0.67
     },
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": 4.74,
-      "month": 3.89
+      "week": 5.76,
+      "month": 8.95
     },
     {
       "name": "Health Care",
       "etf": "XLV",
-      "week": 2.91,
-      "month": 3.7
+      "week": 3.41,
+      "month": -1.85
     },
     {
       "name": "Energy",
       "etf": "XLE",
-      "week": 1.58,
-      "month": -9.93
+      "week": 2.84,
+      "month": -10.5
     }
   ],
   "topN": 3,
   "deep": [
     {
-      "name": "Materials",
-      "etf": "XLB",
-      "week": 5.52,
-      "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
-      "leaders": [
-        {
-          "t": "AYA",
-          "n": "Aya Gold & Silver Inc.",
-          "p": 22.84,
-          "w": 24.81,
-          "m": -8.51,
-          "rsi": 50.9,
-          "a": false,
-          "mc": 3293422043.036685
-        },
-        {
-          "t": "IAG",
-          "n": "Iamgold Corporation",
-          "p": 17.34,
-          "w": 16.03,
-          "m": 2.3,
-          "rsi": 52.7,
-          "a": true,
-          "mc": 9826578017.914766
-        },
-        {
-          "t": "EXK",
-          "n": "Endeavour Silver Corporation",
-          "p": 6.87,
-          "w": 15.66,
-          "m": -11.81,
-          "rsi": 46.1,
-          "a": false,
-          "mc": 2035081202.9097996
-        },
-        {
-          "t": "EGO",
-          "n": "Eldorado Gold Corporation",
-          "p": 30.44,
-          "w": 15.35,
-          "m": -10.05,
-          "rsi": 47.3,
-          "a": false,
-          "mc": 7954576499.24009
-        },
-        {
-          "t": "GPK",
-          "n": "Graphic Packaging Holding Company",
-          "p": 11.9,
-          "w": 14.42,
-          "m": 39.84,
-          "rsi": 68.4,
-          "a": true,
-          "mc": 3523471459.67882
-        }
-      ],
-      "follow": [
-        {
-          "t": "JHX",
-          "n": "James Hardie Industries plc.",
-          "p": 29.04,
-          "w": 8.85,
-          "m": 9.63,
-          "rsi": 59.2,
-          "a": true,
-          "mc": 16891242508.83663
-        },
-        {
-          "t": "CRH",
-          "n": "CRH PLC",
-          "p": 98.11,
-          "w": 7.75,
-          "m": 14.35,
-          "rsi": 61.9,
-          "a": true,
-          "mc": 65265793276.77934
-        },
-        {
-          "t": "MOS",
-          "n": "Mosaic Company (The)",
-          "p": 21.04,
-          "w": 6.53,
-          "m": 12.15,
-          "rsi": 53.5,
-          "a": true,
-          "mc": 6688693047.756264
-        },
-        {
-          "t": "AMCR",
-          "n": "Amcor plc",
-          "p": 45.56,
-          "w": 5.9,
-          "m": 0.66,
-          "rsi": 56.2,
-          "a": true,
-          "mc": 21064467994.554825
-        },
-        {
-          "t": "SUZ",
-          "n": "Suzano S.A.",
-          "p": 9.71,
-          "w": 5.43,
-          "m": 9.47,
-          "rsi": 62.2,
-          "a": true,
-          "mc": 12132665724.948599
-        }
-      ]
-    },
-    {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": 4.74,
+      "week": 5.76,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
+        {
+          "t": "T/PA",
+          "n": "AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 5.000% Perpetual Preferred Stock, Series A",
+          "p": 16.91,
+          "w": 6.55,
+          "m": 5.69,
+          "rsi": 58.9,
+          "a": true,
+          "mc": 155612543488
+        },
         {
           "t": "VIV",
           "n": "Telefonica Brasil S.A.",
-          "p": 12.9,
-          "w": 10.73,
-          "m": 11.21,
-          "rsi": 63.7,
+          "p": 12.65,
+          "w": 6.21,
+          "m": 12.9,
+          "rsi": 59.4,
           "a": true,
-          "mc": 20270313234.907
+          "mc": 20169637220.018
+        },
+        {
+          "t": "T",
+          "n": "AT&T Inc.",
+          "p": 23.1,
+          "w": 4.71,
+          "m": 8.4,
+          "rsi": 59.4,
+          "a": true,
+          "mc": 155612543488
         },
         {
           "t": "ASTS",
           "n": "AST SpaceMobile, Inc.",
-          "p": 26.85,
-          "w": 8.05,
-          "m": -34.51,
-          "rsi": 38.0,
+          "p": 28.59,
+          "w": 4.67,
+          "m": -30.39,
+          "rsi": 41.7,
           "a": false,
-          "mc": 10474444684.490778
+          "mc": 11153235377
         },
         {
-          "t": "T",
-          "n": "AT&T Inc.",
-          "p": 23.21,
-          "w": 4.93,
-          "m": 10.79,
-          "rsi": 61.3,
-          "a": true,
-          "mc": 156353548343.54376
-        },
-        {
-          "t": "LBTYA",
-          "n": "Liberty Global Ltd.",
-          "p": 10.57,
-          "w": 4.65,
-          "m": 35.69,
-          "rsi": 65.7,
-          "a": true,
-          "mc": 3507682489.1976967
-        },
-        {
-          "t": "TMUS",
-          "n": "T-Mobile US, Inc.",
-          "p": 170.19,
-          "w": 3.5,
-          "m": 16.76,
-          "rsi": 58.8,
-          "a": true,
-          "mc": 180277600902.04962
+          "t": "TIGO",
+          "n": "Millicom International Cellular S.A.",
+          "p": 81.25,
+          "w": 4.41,
+          "m": 2.67,
+          "rsi": 50.0,
+          "a": false,
+          "mc": 13612692642
         }
       ],
       "follow": [
         {
+          "t": "T/PA",
+          "n": "AT&T Inc. Depositary Shares, each representing a 1/1,000th interest in a share of 5.000% Perpetual Preferred Stock, Series A",
+          "p": 16.91,
+          "w": 6.55,
+          "m": 5.69,
+          "rsi": 58.9,
+          "a": true,
+          "mc": 155612543488
+        },
+        {
+          "t": "VIV",
+          "n": "Telefonica Brasil S.A.",
+          "p": 12.65,
+          "w": 6.21,
+          "m": 12.9,
+          "rsi": 59.4,
+          "a": true,
+          "mc": 20169637220.018
+        },
+        {
           "t": "T",
           "n": "AT&T Inc.",
-          "p": 23.21,
-          "w": 4.93,
-          "m": 10.79,
-          "rsi": 61.3,
+          "p": 23.1,
+          "w": 4.71,
+          "m": 8.4,
+          "rsi": 59.4,
           "a": true,
-          "mc": 156353548343.54376
+          "mc": 155612543488
         },
         {
           "t": "LBTYA",
           "n": "Liberty Global Ltd.",
-          "p": 10.57,
-          "w": 4.65,
-          "m": 35.69,
-          "rsi": 65.7,
+          "p": 10.52,
+          "w": 4.37,
+          "m": 36.27,
+          "rsi": 64.5,
           "a": true,
-          "mc": 3507682489.1976967
+          "mc": 3504673739.9999995
         },
         {
-          "t": "TMUS",
-          "n": "T-Mobile US, Inc.",
-          "p": 170.19,
-          "w": 3.5,
-          "m": 16.76,
-          "rsi": 58.8,
+          "t": "LBTYK",
+          "n": "Liberty Global Ltd.",
+          "p": 10.37,
+          "w": 4.22,
+          "m": 36.63,
+          "rsi": 66.5,
           "a": true,
-          "mc": 180277600902.04962
-        },
-        {
-          "t": "VZ",
-          "n": "Verizon Communications Inc.",
-          "p": 47.54,
-          "w": 2.28,
-          "m": 8.17,
-          "rsi": 62.7,
-          "a": true,
-          "mc": 197034190703.75546
-        },
-        {
-          "t": "BCE",
-          "n": "BCE, Inc.",
-          "p": 21.92,
-          "w": 1.39,
-          "m": 9.27,
-          "rsi": 56.7,
-          "a": true,
-          "mc": 20440965328.10766
+          "mc": 3504673740
         }
       ]
     },
     {
-      "name": "Consumer Discretionary",
-      "etf": "XLY",
-      "week": 3.76,
+      "name": "Materials",
+      "etf": "XLB",
+      "week": 4.47,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
-          "t": "ANF",
-          "n": "Abercrombie & Fitch Company",
-          "p": 184.43,
-          "w": 31.84,
-          "m": 12.39,
-          "rsi": 69.3,
+          "t": "GPK",
+          "n": "Graphic Packaging Holding Company",
+          "p": 12.02,
+          "w": 16.7,
+          "m": 34.75,
+          "rsi": 69.4,
           "a": true,
-          "mc": 7826172922.473158
+          "mc": 3559002258
         },
         {
-          "t": "KSS",
-          "n": "Kohl's Corporation",
-          "p": 27.77,
-          "w": 22.33,
-          "m": 18.62,
-          "rsi": 65.7,
-          "a": true,
-          "mc": 3148463883.3704123
+          "t": "AYA",
+          "n": "Aya Gold & Silver Inc.",
+          "p": 22.03,
+          "w": 12.97,
+          "m": -5.17,
+          "rsi": 48.3,
+          "a": false,
+          "mc": 3176623789.0472717
         },
         {
-          "t": "DKS",
-          "n": "Dick's Sporting Goods Inc",
-          "p": 164.41,
-          "w": 20.6,
-          "m": 16.87,
-          "rsi": 64.8,
+          "t": "SW",
+          "n": "Smurfit WestRock plc",
+          "p": 43.24,
+          "w": 11.44,
+          "m": 2.13,
+          "rsi": 55.4,
           "a": true,
-          "mc": 14620474395.948042
+          "mc": 22609904987.000004
         },
         {
-          "t": "CPNG",
-          "n": "Coupang, Inc.",
-          "p": 16.33,
-          "w": 17.4,
-          "m": 17.31,
-          "rsi": 61.8,
-          "a": true,
-          "mc": 29268220394.621502
+          "t": "EGO",
+          "n": "Eldorado Gold Corporation",
+          "p": 29.82,
+          "w": 10.2,
+          "m": -3.62,
+          "rsi": 45.7,
+          "a": false,
+          "mc": 7792558207.740984
         },
         {
-          "t": "GAP",
-          "n": "Gap, Inc. (The)",
-          "p": 23.68,
-          "w": 16.94,
-          "m": 9.17,
-          "rsi": 60.4,
+          "t": "GGB",
+          "n": "Gerdau S.A.",
+          "p": 4.76,
+          "w": 10.19,
+          "m": 2.37,
+          "rsi": 57.3,
           "a": true,
-          "mc": 8339343674.871176
+          "mc": 8685142307.931
         }
       ],
       "follow": [
         {
-          "t": "SGI",
-          "n": "Somnigroup International Inc.",
-          "p": 64.85,
-          "w": 8.68,
-          "m": 2.43,
+          "t": "OC",
+          "n": "Owens Corning Inc",
+          "p": 120.83,
+          "w": 6.65,
+          "m": -1.1,
+          "rsi": 53.2,
+          "a": true,
+          "mc": 9319366042
+        },
+        {
+          "t": "AXTA",
+          "n": "Axalta Coating Systems Ltd.",
+          "p": 37.33,
+          "w": 6.54,
+          "m": 10.12,
+          "rsi": 59.9,
+          "a": true,
+          "mc": 7990303591
+        },
+        {
+          "t": "ATI",
+          "n": "ATI Inc.",
+          "p": 186.16,
+          "w": 6.38,
+          "m": 10.11,
           "rsi": 54.7,
           "a": true,
-          "mc": 14931708864.686123
+          "mc": 25284755842.999996
         },
         {
-          "t": "DHI",
-          "n": "D.R. Horton, Inc.",
-          "p": 156.8,
-          "w": 8.16,
-          "m": 6.86,
-          "rsi": 62.5,
+          "t": "MLM",
+          "n": "Martin Marietta Materials, Inc.",
+          "p": 544.1,
+          "w": 6.15,
+          "m": 1.3,
+          "rsi": 61.0,
           "a": true,
-          "mc": 41958985802.90942
+          "mc": 38695565679
         },
         {
-          "t": "PHM",
-          "n": "PulteGroup, Inc.",
-          "p": 134.49,
-          "w": 8.08,
-          "m": 10.68,
-          "rsi": 62.8,
+          "t": "AMCR",
+          "n": "Amcor plc",
+          "p": 45.52,
+          "w": 6.07,
+          "m": -3.56,
+          "rsi": 55.9,
           "a": true,
-          "mc": 24757825826.573273
+          "mc": 21045975229
+        }
+      ]
+    },
+    {
+      "name": "Health Care",
+      "etf": "XLV",
+      "week": 3.41,
+      "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
+      "leaders": [
+        {
+          "t": "SMMT",
+          "n": "Summit Therapeutics Inc.",
+          "p": 20.41,
+          "w": 92.0,
+          "m": 27.32,
+          "rsi": 69.2,
+          "a": true,
+          "mc": 16323181404.000002
         },
         {
-          "t": "TSLA",
-          "n": "Tesla, Inc.",
-          "p": 400,
-          "w": 7.98,
-          "m": -2.48,
-          "rsi": 56.4,
+          "t": "COGT",
+          "n": "Cogent Biosciences, Inc.",
+          "p": 38.1,
+          "w": 36.46,
+          "m": 20.0,
+          "rsi": 69.7,
           "a": true,
-          "mc": 1581103283582.8906
+          "mc": 6629188119.999999
         },
         {
-          "t": "AEO",
-          "n": "American Eagle Outfitters, Inc.",
-          "p": 22.65,
-          "w": 7.65,
-          "m": 16.81,
-          "rsi": 64.8,
+          "t": "STOK",
+          "n": "Stoke Therapeutics, Inc.",
+          "p": 37.11,
+          "w": 35.14,
+          "m": 42.51,
+          "rsi": 82.2,
           "a": true,
-          "mc": 3795536139.7770267
+          "mc": 2427226827
+        },
+        {
+          "t": "VERA",
+          "n": "Vera Therapeutics, Inc.",
+          "p": 34.92,
+          "w": 34.75,
+          "m": 15.25,
+          "rsi": 66.4,
+          "a": true,
+          "mc": 2524673081
+        },
+        {
+          "t": "NAMS",
+          "n": "NewAmsterdam Pharma Company N.V.",
+          "p": 24.55,
+          "w": 28.0,
+          "m": 19.17,
+          "rsi": 65.9,
+          "a": true,
+          "mc": 2944281415.9999995
+        }
+      ],
+      "follow": [
+        {
+          "t": "ARDT",
+          "n": "Ardent Health, Inc.",
+          "p": 16.32,
+          "w": 8.29,
+          "m": 31.3,
+          "rsi": 59.4,
+          "a": true,
+          "mc": 2300081778
+        },
+        {
+          "t": "PHVS",
+          "n": "Pharvaris N.V.",
+          "p": 34.77,
+          "w": 8.28,
+          "m": 3.85,
+          "rsi": 61.0,
+          "a": true,
+          "mc": 2461435479.0000005
+        },
+        {
+          "t": "GH",
+          "n": "Guardant Health, Inc.",
+          "p": 164.89,
+          "w": 8.27,
+          "m": -9.64,
+          "rsi": 56.1,
+          "a": true,
+          "mc": 22307302681.000004
+        },
+        {
+          "t": "ORKA",
+          "n": "Oruka Therapeutics, Inc.",
+          "p": 107,
+          "w": 8.1,
+          "m": 12.79,
+          "rsi": 61.3,
+          "a": true,
+          "mc": 7256992218.000001
+        },
+        {
+          "t": "SRRK",
+          "n": "Scholar Rock Holding Corporation",
+          "p": 53.53,
+          "w": 7.77,
+          "m": 21.55,
+          "rsi": 64.9,
+          "a": true,
+          "mc": 6530899583
         }
       ]
     }
