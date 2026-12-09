@@ -1,73 +1,73 @@
 {
-  "stand": "08.12.2026 (täglich nach US-Schluss)",
+  "stand": "09.12.2026 (täglich nach US-Schluss)",
   "quelle": "TradingView (auto)",
-  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Communication Services</b> (+2,1 %). 6 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Communication Services, Utilities, Health Care.",
+  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Communication Services</b> (+2,3 %). 5 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Communication Services, Consumer Staples, Health Care.",
   "sectors": [
     {
       "name": "Technology",
       "etf": "XLK",
-      "week": -2.63,
-      "month": -5.83
+      "week": -2.4,
+      "month": -4.44
     },
     {
       "name": "Industrials",
       "etf": "XLI",
-      "week": 0.34,
-      "month": 2.64
+      "week": -0.6,
+      "month": 2.55
     },
     {
       "name": "Utilities",
       "etf": "XLU",
-      "week": 0.66,
-      "month": 3.44
+      "week": 0.16,
+      "month": 2.41
     },
     {
       "name": "Financials",
       "etf": "XLF",
-      "week": -1.71,
-      "month": -0.85
+      "week": -1.3,
+      "month": -0.63
     },
     {
       "name": "Materials",
       "etf": "XLB",
-      "week": -0.92,
-      "month": 0.06
+      "week": -1.41,
+      "month": -1.08
     },
     {
       "name": "Consumer Discretionary",
       "etf": "XLY",
-      "week": -2.95,
-      "month": 0.42
+      "week": -2.08,
+      "month": 0.3
     },
     {
       "name": "Consumer Staples",
       "etf": "XLP",
-      "week": -0.19,
-      "month": 3.88
+      "week": 1.12,
+      "month": 3.35
     },
     {
       "name": "Real Estate",
       "etf": "XLRE",
-      "week": 0.11,
-      "month": 1.03
+      "week": 0.63,
+      "month": 0.75
     },
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": 2.12,
-      "month": 6.35
+      "week": 2.31,
+      "month": 8.15
     },
     {
       "name": "Health Care",
       "etf": "XLV",
-      "week": 0.44,
-      "month": 2.24
+      "week": 0.95,
+      "month": 2.11
     },
     {
       "name": "Energy",
       "etf": "XLE",
-      "week": 0.35,
-      "month": 1.81
+      "week": -1.07,
+      "month": 2.09
     }
   ],
   "topN": 3,
@@ -75,310 +75,310 @@
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": 2.12,
+      "week": 2.31,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
-          "t": "AD",
-          "n": "Array Digital Infrastructure, Inc.",
-          "p": 34.14,
-          "w": 19.54,
-          "m": 12.65,
-          "rsi": 70.0,
+          "t": "TDS",
+          "n": "Telephone and Data Systems, Inc.",
+          "p": 34.64,
+          "w": 8.45,
+          "m": 8.56,
+          "rsi": 59.6,
           "a": true,
-          "mc": 2953314819.0000005
+          "mc": 3727263916
         },
         {
           "t": "SKM",
           "n": "SK Telecom Co., Ltd.",
-          "p": 30.06,
-          "w": 8.52,
-          "m": -3.81,
-          "rsi": 49.1,
+          "p": 29.98,
+          "w": 8.15,
+          "m": -4.06,
+          "rsi": 48.7,
           "a": false,
-          "mc": 11202192871.76531
-        },
-        {
-          "t": "TDS",
-          "n": "Telephone and Data Systems, Inc.",
-          "p": 34.67,
-          "w": 8.41,
-          "m": 8.65,
-          "rsi": 59.8,
-          "a": true,
-          "mc": 3730492079.4583697
-        },
-        {
-          "t": "LBTYK",
-          "n": "Liberty Global Ltd.",
-          "p": 10.79,
-          "w": 4.55,
-          "m": 14.42,
-          "rsi": 70.0,
-          "a": true,
-          "mc": 3627735455.5310407
+          "mc": 11522694568.664915
         },
         {
           "t": "LBTYA",
           "n": "Liberty Global Ltd.",
-          "p": 10.88,
-          "w": 3.72,
-          "m": 13.57,
-          "rsi": 67.6,
+          "p": 11.35,
+          "w": 7.99,
+          "m": 18.48,
+          "rsi": 72.9,
           "a": true,
-          "mc": 3626818511.6969695
+          "mc": 3772958556.9999995
+        },
+        {
+          "t": "LBTYK",
+          "n": "Liberty Global Ltd.",
+          "p": 11.23,
+          "w": 7.57,
+          "m": 19.09,
+          "rsi": 74.9,
+          "a": true,
+          "mc": 3772958557
+        },
+        {
+          "t": "LUMN",
+          "n": "Lumen Technologies, Inc.",
+          "p": 4.27,
+          "w": 5.96,
+          "m": 4.66,
+          "rsi": 51.2,
+          "a": false,
+          "mc": 4402552246.000001
         }
       ],
       "follow": [
         {
           "t": "TDS",
           "n": "Telephone and Data Systems, Inc.",
-          "p": 34.67,
-          "w": 8.41,
-          "m": 8.65,
-          "rsi": 59.8,
+          "p": 34.64,
+          "w": 8.45,
+          "m": 8.56,
+          "rsi": 59.6,
           "a": true,
-          "mc": 3730492079.4583697
-        },
-        {
-          "t": "VZ",
-          "n": "Verizon Communications Inc.",
-          "p": 48.72,
-          "w": 3.09,
-          "m": 7.95,
-          "rsi": 65.8,
-          "a": true,
-          "mc": 201924824781.64703
+          "mc": 3727263916
         },
         {
           "t": "RCI",
           "n": "Rogers Communication, Inc.",
-          "p": 36.68,
-          "w": 3.06,
-          "m": 10.82,
-          "rsi": 66.6,
+          "p": 36.42,
+          "w": 3.61,
+          "m": 10.03,
+          "rsi": 63.9,
           "a": true,
-          "mc": 19785602003.638397
+          "mc": 19688258558.078968
+        },
+        {
+          "t": "IRDM",
+          "n": "Iridium Communications Inc",
+          "p": 46.06,
+          "w": 1.14,
+          "m": 8.02,
+          "rsi": 55.3,
+          "a": true,
+          "mc": 4889659668
         }
       ]
     },
     {
-      "name": "Utilities",
-      "etf": "XLU",
-      "week": 0.66,
+      "name": "Consumer Staples",
+      "etf": "XLP",
+      "week": 1.12,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
-          "t": "FRVO",
-          "n": "Fervo Energy Company",
-          "p": 11.83,
-          "w": 14.74,
-          "m": 43.22,
-          "rsi": 53.9,
-          "a": false,
-          "mc": 3490096686.4312153
-        },
-        {
-          "t": "TAC",
-          "n": "TransAlta Corporation",
-          "p": 14.5,
-          "w": 11.37,
-          "m": 9.35,
-          "rsi": 65.7,
+          "t": "BRBR",
+          "n": "BellRing Brands, Inc.",
+          "p": 17.67,
+          "w": 11.84,
+          "m": 87.98,
+          "rsi": 82.8,
           "a": true,
-          "mc": 4586349873.578997
+          "mc": 2056573242
         },
         {
-          "t": "BEPC",
-          "n": "Brookfield Renewable Corporation",
-          "p": 34.67,
-          "w": 9.33,
-          "m": 10.24,
-          "rsi": 70.8,
+          "t": "VSTS",
+          "n": "Vestis Corporation",
+          "p": 16.19,
+          "w": 8.08,
+          "m": 16.39,
+          "rsi": 64.3,
           "a": true,
-          "mc": 5230994819.0533
+          "mc": 2141131347.9999995
         },
         {
-          "t": "TRGP",
-          "n": "Targa Resources, Inc.",
-          "p": 309.38,
-          "w": 8.65,
-          "m": 13.3,
+          "t": "CELH",
+          "n": "Celsius Holdings, Inc.",
+          "p": 35.1,
+          "w": 6.49,
+          "m": 20.91,
+          "rsi": 63.4,
+          "a": true,
+          "mc": 8794526367
+        },
+        {
+          "t": "ELF",
+          "n": "e.l.f. Beauty, Inc.",
+          "p": 123.16,
+          "w": 6.44,
+          "m": 13.95,
           "rsi": 60.6,
           "a": true,
-          "mc": 66351000000
+          "mc": 7284623047
         },
         {
-          "t": "BIP",
-          "n": "Brookfield Infrastructure Partners Inc.",
-          "p": 47.73,
-          "w": 5.88,
-          "m": 25.87,
-          "rsi": 70.6,
+          "t": "PRMB",
+          "n": "Primo Brands Corporation",
+          "p": 24.12,
+          "w": 5.84,
+          "m": 10.95,
+          "rsi": 64.1,
           "a": true,
-          "mc": 37681881020.869705
+          "mc": 8720540039
         }
       ],
       "follow": [
         {
-          "t": "TRGP",
-          "n": "Targa Resources, Inc.",
-          "p": 309.38,
-          "w": 8.65,
-          "m": 13.3,
+          "t": "VSTS",
+          "n": "Vestis Corporation",
+          "p": 16.19,
+          "w": 8.08,
+          "m": 16.39,
+          "rsi": 64.3,
+          "a": true,
+          "mc": 2141131347.9999995
+        },
+        {
+          "t": "CELH",
+          "n": "Celsius Holdings, Inc.",
+          "p": 35.1,
+          "w": 6.49,
+          "m": 20.91,
+          "rsi": 63.4,
+          "a": true,
+          "mc": 8794526367
+        },
+        {
+          "t": "ELF",
+          "n": "e.l.f. Beauty, Inc.",
+          "p": 123.16,
+          "w": 6.44,
+          "m": 13.95,
           "rsi": 60.6,
           "a": true,
-          "mc": 66351000000
+          "mc": 7284623047
         },
         {
-          "t": "CWEN",
-          "n": "Clearway Energy, Inc.",
-          "p": 32.31,
-          "w": 4.87,
-          "m": -6.4,
-          "rsi": 52.8,
+          "t": "PRMB",
+          "n": "Primo Brands Corporation",
+          "p": 24.12,
+          "w": 5.84,
+          "m": 10.95,
+          "rsi": 64.1,
           "a": true,
-          "mc": 6632430664
+          "mc": 8720540039
         },
         {
-          "t": "OKE",
-          "n": "ONEOK, Inc.",
-          "p": 92,
-          "w": 4.51,
-          "m": 7.44,
-          "rsi": 58.6,
+          "t": "DEO",
+          "n": "Diageo plc",
+          "p": 105.38,
+          "w": 4.91,
+          "m": 7.32,
+          "rsi": 66.4,
           "a": true,
-          "mc": 58001442734.67883
-        },
-        {
-          "t": "CNP",
-          "n": "CenterPoint Energy, Inc (Holding Co)",
-          "p": 41.83,
-          "w": 3.72,
-          "m": 6.17,
-          "rsi": 62.1,
-          "a": true,
-          "mc": 27728255993.22063
-        },
-        {
-          "t": "SRE",
-          "n": "DBA Sempra",
-          "p": 81.79,
-          "w": 3.04,
-          "m": 4.14,
-          "rsi": 59.1,
-          "a": true,
-          "mc": 53482514145.78982
+          "mc": 58537155131.7066
         }
       ]
     },
     {
       "name": "Health Care",
       "etf": "XLV",
-      "week": 0.44,
+      "week": 0.95,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
           "t": "SMMT",
           "n": "Summit Therapeutics Inc.",
-          "p": 28.49,
-          "w": 66.41,
-          "m": 92.63,
-          "rsi": 77.8,
+          "p": 25.54,
+          "w": 27.76,
+          "m": 72.68,
+          "rsi": 67.2,
           "a": true,
-          "mc": 22785273368.795177
+          "mc": 20425970702.999996
+        },
+        {
+          "t": "BIIB",
+          "n": "Biogen Inc.",
+          "p": 300.06,
+          "w": 14.72,
+          "m": 24.36,
+          "rsi": 69.0,
+          "a": true,
+          "mc": 44354933594
         },
         {
           "t": "SLS",
           "n": "SELLAS Life Sciences Group, Inc.",
-          "p": 17.27,
-          "w": 21.53,
-          "m": 115.07,
-          "rsi": 63.4,
+          "p": 16.7,
+          "w": 13.92,
+          "m": 107.97,
+          "rsi": 60.8,
           "a": true,
-          "mc": 3520647701.9878325
+          "mc": 3404447998.0000005
         },
         {
-          "t": "REPL",
-          "n": "Replimune Group, Inc.",
-          "p": 26.9,
-          "w": 18.19,
-          "m": 33.17,
-          "rsi": 76.9,
+          "t": "ATRC",
+          "n": "AtriCure, Inc.",
+          "p": 61.01,
+          "w": 13.42,
+          "m": 1.68,
+          "rsi": 56.6,
           "a": true,
-          "mc": 2550130858.9999995
+          "mc": 3106768311
         },
         {
-          "t": "NEO",
-          "n": "NeoGenomics, Inc.",
-          "p": 17.57,
-          "w": 17.84,
-          "m": 4.27,
-          "rsi": 58.7,
+          "t": "LQDA",
+          "n": "Liquidia Corporation",
+          "p": 63.81,
+          "w": 11.32,
+          "m": 43.07,
+          "rsi": 70.3,
           "a": true,
-          "mc": 2273372847.0823464
-        },
-        {
-          "t": "BEAM",
-          "n": "Beam Therapeutics Inc.",
-          "p": 27.5,
-          "w": 14.11,
-          "m": 5.49,
-          "rsi": 60.1,
-          "a": true,
-          "mc": 2846130246.759093
+          "mc": 5749692382.999999
         }
       ],
       "follow": [
         {
-          "t": "ADPT",
-          "n": "Adaptive Biotechnologies Corporation",
-          "p": 31.65,
-          "w": 8.65,
-          "m": 17.31,
-          "rsi": 63.6,
+          "t": "CDNA",
+          "n": "CareDx, Inc.",
+          "p": 85,
+          "w": 7.76,
+          "m": 9.15,
+          "rsi": 60.6,
           "a": true,
-          "mc": 5123397393.739117
+          "mc": 4466136719
+        },
+        {
+          "t": "BEAM",
+          "n": "Beam Therapeutics Inc.",
+          "p": 27.47,
+          "w": 7.47,
+          "m": 5.37,
+          "rsi": 60.0,
+          "a": true,
+          "mc": 2843025146
         },
         {
           "t": "MRNA",
           "n": "Moderna, Inc.",
-          "p": 258.39,
-          "w": 8.11,
-          "m": 5.29,
-          "rsi": 61.5,
+          "p": 256.68,
+          "w": 6.07,
+          "m": 4.6,
+          "rsi": 60.7,
           "a": true,
-          "mc": 104550015625.00002
+          "mc": 103858109375.00002
         },
         {
-          "t": "CDNA",
-          "n": "CareDx, Inc.",
-          "p": 85.56,
-          "w": 8.0,
-          "m": 9.87,
-          "rsi": 61.6,
+          "t": "NEO",
+          "n": "NeoGenomics, Inc.",
+          "p": 18.2,
+          "w": 6.06,
+          "m": 8.01,
+          "rsi": 62.8,
           "a": true,
-          "mc": 4495560624.572321
+          "mc": 2354888428
         },
         {
-          "t": "COGT",
-          "n": "Cogent Biosciences, Inc.",
-          "p": 38.47,
-          "w": 6.8,
-          "m": 30.27,
-          "rsi": 66.1,
+          "t": "BTSG",
+          "n": "BrightSpring Health Services, Inc.",
+          "p": 69.79,
+          "w": 5.39,
+          "m": 5.63,
+          "rsi": 58.5,
           "a": true,
-          "mc": 6693566611.267816
-        },
-        {
-          "t": "BMY",
-          "n": "Bristol-Myers Squibb Company",
-          "p": 64.69,
-          "w": 5.27,
-          "m": 5.26,
-          "rsi": 60.9,
-          "a": true,
-          "mc": 132231905802.5091
+          "mc": 13887136718.999998
         }
       ]
     }
