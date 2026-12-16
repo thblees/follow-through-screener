@@ -1,73 +1,73 @@
 {
-  "stand": "15.12.2026 (täglich nach US-Schluss)",
+  "stand": "16.12.2026 (täglich nach US-Schluss)",
   "quelle": "TradingView (auto)",
-  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Real Estate</b> (-0,8 %). 0 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Real Estate, Communication Services, Consumer Discretionary.",
+  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Real Estate</b> (-1,4 %). 0 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Real Estate, Communication Services, Consumer Discretionary.",
   "sectors": [
     {
       "name": "Technology",
       "etf": "XLK",
-      "week": -3.3,
-      "month": -11.8
+      "week": -3.99,
+      "month": -12.43
     },
     {
       "name": "Industrials",
       "etf": "XLI",
-      "week": -3.39,
-      "month": -5.37
+      "week": -4.71,
+      "month": -6.66
     },
     {
       "name": "Utilities",
       "etf": "XLU",
-      "week": -3.77,
-      "month": -3.86
+      "week": -4.6,
+      "month": -4.69
     },
     {
       "name": "Financials",
       "etf": "XLF",
-      "week": -5.85,
-      "month": -9.43
+      "week": -6.32,
+      "month": -9.88
     },
     {
       "name": "Materials",
       "etf": "XLB",
-      "week": -5.9,
-      "month": -7.59
+      "week": -7.21,
+      "month": -8.88
     },
     {
       "name": "Consumer Discretionary",
       "etf": "XLY",
-      "week": -1.87,
-      "month": -4.99
+      "week": -2.89,
+      "month": -5.97
     },
     {
       "name": "Consumer Staples",
       "etf": "XLP",
-      "week": -3.52,
-      "month": -3.14
+      "week": -4.41,
+      "month": -4.04
     },
     {
       "name": "Real Estate",
       "etf": "XLRE",
-      "week": -0.75,
-      "month": -1.62
+      "week": -1.38,
+      "month": -2.25
     },
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": -1.44,
-      "month": 0.63
+      "week": -2.32,
+      "month": -0.26
     },
     {
       "name": "Health Care",
       "etf": "XLV",
-      "week": -4.64,
-      "month": -6.32
+      "week": -4.99,
+      "month": -6.66
     },
     {
       "name": "Energy",
       "etf": "XLE",
-      "week": -7.93,
-      "month": -11.21
+      "week": -9.01,
+      "month": -12.25
     }
   ],
   "topN": 3,
@@ -75,239 +75,310 @@
     {
       "name": "Real Estate",
       "etf": "XLRE",
-      "week": -0.75,
+      "week": -1.38,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
-          "t": "NU",
-          "n": "Nu Holdings Ltd.",
-          "p": 12.69,
-          "w": 5.75,
-          "m": 2.67,
-          "rsi": 51.9,
+          "t": "XXI",
+          "n": "Twenty One Capital, Inc.",
+          "p": 4.38,
+          "w": 24.79,
+          "m": -13.61,
+          "rsi": 50.8,
           "a": false,
-          "mc": 61400999975.55504
+          "mc": 2853581239
         },
         {
-          "t": "DX",
-          "n": "Dynex Capital, Inc.",
-          "p": 10.15,
-          "w": 4.15,
-          "m": 1.35,
-          "rsi": 50.4,
+          "t": "GGAL",
+          "n": "Grupo Financiero Galicia S.A.",
+          "p": 29.82,
+          "w": 12.36,
+          "m": 3.01,
+          "rsi": 55.3,
           "a": false,
-          "mc": 2636513268.133692
+          "mc": 5191131040.11144
         },
         {
           "t": "PURR",
           "n": "Hyperliquid Strategies Inc",
-          "p": 7.53,
-          "w": 3.94,
-          "m": -16.39,
-          "rsi": 45.0,
+          "p": 7.61,
+          "w": 5.11,
+          "m": -15.44,
+          "rsi": 45.8,
           "a": false,
-          "mc": 2084490635.0607285
+          "mc": 2108036457.0000002
         },
         {
-          "t": "NLY",
-          "n": "Annaly Capital Management Inc.",
-          "p": 17.75,
-          "w": 3.05,
-          "m": 0.2,
-          "rsi": 50.2,
+          "t": "NU",
+          "n": "Nu Holdings Ltd.",
+          "p": 12.54,
+          "w": 4.5,
+          "m": 1.46,
+          "rsi": 50.4,
           "a": false,
-          "mc": 13988507438.67591
+          "mc": 60675219834.00001
         },
         {
-          "t": "AGNC",
-          "n": "AGNC Investment Corp.",
-          "p": 8.01,
-          "w": 2.96,
-          "m": -3.26,
-          "rsi": 46.2,
-          "a": false,
-          "mc": 10203310991.797998
+          "t": "PRCH",
+          "n": "Porch Group, Inc.",
+          "p": 22.81,
+          "w": 4.39,
+          "m": 7.04,
+          "rsi": 58.4,
+          "a": true,
+          "mc": 2607910091.0000005
         }
       ],
       "follow": [
         {
-          "t": "PLD",
-          "n": "Prologis, Inc.",
-          "p": 129.21,
-          "w": 1.48,
-          "m": 0.32,
-          "rsi": 55.9,
+          "t": "PRCH",
+          "n": "Porch Group, Inc.",
+          "p": 22.81,
+          "w": 4.39,
+          "m": 7.04,
+          "rsi": 58.4,
           "a": true,
-          "mc": 125274710461.54681
+          "mc": 2607910091.0000005
+        },
+        {
+          "t": "SLDE",
+          "n": "Slide Insurance Holdings, Inc.",
+          "p": 25.55,
+          "w": 3.69,
+          "m": -1.96,
+          "rsi": 52.7,
+          "a": true,
+          "mc": 2995702908
+        },
+        {
+          "t": "VNO",
+          "n": "Vornado Realty Trust",
+          "p": 37.15,
+          "w": 2.77,
+          "m": 6.05,
+          "rsi": 61.4,
+          "a": true,
+          "mc": 6947300839
+        },
+        {
+          "t": "CURB",
+          "n": "Curbline Properties Corp.",
+          "p": 29.56,
+          "w": 2.67,
+          "m": 0.65,
+          "rsi": 57.5,
+          "a": true,
+          "mc": 3589298894
+        },
+        {
+          "t": "IRT",
+          "n": "Independence Realty Trust, Inc.",
+          "p": 15.22,
+          "w": 2.35,
+          "m": 1.94,
+          "rsi": 58.4,
+          "a": true,
+          "mc": 3680369249
         }
       ]
     },
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": -1.44,
+      "week": -2.32,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
-          "t": "LUMN",
-          "n": "Lumen Technologies, Inc.",
-          "p": 4.38,
-          "w": 15.44,
-          "m": 4.67,
-          "rsi": 52.3,
-          "a": false,
-          "mc": 4510812038.24201
-        },
-        {
           "t": "SPCX",
           "n": "Space Exploration Technologies Corp",
-          "p": 148.04,
-          "w": 15.24,
-          "m": 5.61,
-          "rsi": 58.8,
+          "p": 149.25,
+          "w": 16.18,
+          "m": 6.48,
+          "rsi": 59.7,
           "a": true,
-          "mc": 2010540599766.792
+          "mc": 2026973728364.0002
+        },
+        {
+          "t": "LUMN",
+          "n": "Lumen Technologies, Inc.",
+          "p": 4.36,
+          "w": 14.91,
+          "m": 4.19,
+          "rsi": 51.9,
+          "a": false,
+          "mc": 4490191085
         },
         {
           "t": "VOD",
           "n": "Vodafone Group Plc",
-          "p": 15.32,
-          "w": 9.39,
-          "m": 0.03,
-          "rsi": 61.5,
+          "p": 15.38,
+          "w": 9.78,
+          "m": 0.39,
+          "rsi": 62.1,
           "a": true,
-          "mc": 35635320151.8984
+          "mc": 35775751671.948006
         },
         {
-          "t": "T",
-          "n": "AT&T Inc.",
-          "p": 22.34,
-          "w": 2.15,
-          "m": 0.05,
-          "rsi": 45.6,
-          "a": false,
-          "mc": 150496857749.01852
+          "t": "LBTYA",
+          "n": "Liberty Global Ltd.",
+          "p": 11.58,
+          "w": 6.73,
+          "m": 8.83,
+          "rsi": 69.4,
+          "a": true,
+          "mc": 3829161977
         },
         {
-          "t": "VZ",
-          "n": "Verizon Communications Inc.",
-          "p": 48.08,
-          "w": 0.14,
-          "m": 2.57,
-          "rsi": 56.6,
+          "t": "IRDM",
+          "n": "Iridium Communications Inc",
+          "p": 48.09,
+          "w": 6.09,
+          "m": 4.18,
+          "rsi": 63.9,
           "a": true,
-          "mc": 199251559556.44315
+          "mc": 5105161213
         }
       ],
-      "follow": []
+      "follow": [
+        {
+          "t": "IRDM",
+          "n": "Iridium Communications Inc",
+          "p": 48.09,
+          "w": 6.09,
+          "m": 4.18,
+          "rsi": 63.9,
+          "a": true,
+          "mc": 5105161213
+        },
+        {
+          "t": "VIV",
+          "n": "Telefonica Brasil S.A.",
+          "p": 12.1,
+          "w": 1.42,
+          "m": 1.17,
+          "rsi": 49.9,
+          "a": true,
+          "mc": 19212182556.73
+        },
+        {
+          "t": "RCI",
+          "n": "Rogers Communication, Inc.",
+          "p": 36.52,
+          "w": 1.19,
+          "m": 10.27,
+          "rsi": 61.7,
+          "a": true,
+          "mc": 19760589116.9232
+        }
+      ]
     },
     {
       "name": "Consumer Discretionary",
       "etf": "XLY",
-      "week": -1.87,
+      "week": -2.89,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
           "t": "CHWY",
           "n": "Chewy, Inc.",
-          "p": 27.34,
-          "w": 34.11,
-          "m": 21.59,
-          "rsi": 73.8,
+          "p": 26.1,
+          "w": 28.0,
+          "m": 16.05,
+          "rsi": 66.2,
           "a": true,
-          "mc": 10741905405.30261
+          "mc": 10252833813
         },
         {
           "t": "SKYD",
           "n": "Skydance Corporation",
-          "p": 7.85,
-          "w": 21.52,
-          "m": 4.39,
-          "rsi": 64.6,
+          "p": 7.76,
+          "w": 20.12,
+          "m": 3.19,
+          "rsi": 63.4,
           "a": true,
-          "mc": 39597147363.346245
+          "mc": 39143169642.00001
         },
         {
           "t": "AMC",
           "n": "AMC Entertainment Holdings, Inc.",
-          "p": 3.77,
-          "w": 15.49,
-          "m": 12.72,
-          "rsi": 65.9,
+          "p": 3.87,
+          "w": 18.71,
+          "m": 15.87,
+          "rsi": 68.0,
           "a": true,
-          "mc": 3360656381.4144382
+          "mc": 3454379755.0000005
         },
         {
           "t": "CPRT",
           "n": "Copart, Inc.",
-          "p": 32.65,
-          "w": 14.38,
-          "m": 1.7,
-          "rsi": 60.0,
+          "p": 32.73,
+          "w": 14.68,
+          "m": 1.96,
+          "rsi": 60.5,
           "a": true,
-          "mc": 28475008780.721737
+          "mc": 28549149628
         },
         {
-          "t": "NIO",
-          "n": "NIO Inc.",
-          "p": 2.63,
-          "w": 13.09,
-          "m": -12.31,
-          "rsi": 46.3,
+          "t": "XPEV",
+          "n": "XPeng Inc.",
+          "p": 8.91,
+          "w": 10.82,
+          "m": -4.14,
+          "rsi": 50.1,
           "a": false,
-          "mc": 6440500362.46708
+          "mc": 8763151207.1048
         }
       ],
       "follow": [
         {
           "t": "LI",
           "n": "Li Auto Inc.",
-          "p": 11.87,
-          "w": 7.67,
-          "m": 4.03,
-          "rsi": 54.6,
+          "p": 11.77,
+          "w": 6.81,
+          "m": 3.2,
+          "rsi": 53.5,
           "a": true,
-          "mc": 11939991478.23867
+          "mc": 12242768609.130398
         },
         {
           "t": "CPNG",
           "n": "Coupang, Inc.",
-          "p": 17.46,
-          "w": 7.18,
-          "m": 14.49,
-          "rsi": 65.5,
+          "p": 17.39,
+          "w": 6.75,
+          "m": 14.03,
+          "rsi": 64.4,
           "a": true,
-          "mc": 31302476684.257587
+          "mc": 31168054499
         },
         {
-          "t": "CVNA",
-          "n": "Carvana Co.",
-          "p": 77.44,
-          "w": 3.33,
-          "m": 8.87,
-          "rsi": 60.2,
+          "t": "TCOM",
+          "n": "Trip.com Group Limited",
+          "p": 42.91,
+          "w": 3.1,
+          "m": 0.09,
+          "rsi": 55.2,
           "a": true,
-          "mc": 85436538592.85515
+          "mc": 28712008452.709995
         },
         {
-          "t": "JD",
-          "n": "JD.com, Inc.",
-          "p": 26.79,
-          "w": 3.06,
-          "m": -1.78,
-          "rsi": 53.0,
+          "t": "HAS",
+          "n": "Hasbro, Inc.",
+          "p": 116.12,
+          "w": 2.38,
+          "m": -4.97,
+          "rsi": 52.8,
           "a": true,
-          "mc": 33058852688.8739
+          "mc": 16240844870
         },
         {
-          "t": "PDD",
-          "n": "PDD Holdings Inc.",
-          "p": 87.65,
-          "w": 1.4,
-          "m": 13.83,
-          "rsi": 54.5,
+          "t": "IMAX",
+          "n": "Imax Corporation",
+          "p": 49.78,
+          "w": 1.95,
+          "m": 2.77,
+          "rsi": 53.1,
           "a": true,
-          "mc": 122525970055
+          "mc": 2748000481.0000005
         }
       ]
     }
