@@ -1,332 +1,322 @@
 {
-  "stand": "17.12.2026 (täglich nach US-Schluss)",
+  "stand": "18.12.2026 (täglich nach US-Schluss)",
   "quelle": "TradingView (auto)",
-  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Real Estate</b> (-0,3 %). 0 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Real Estate, Technology, Communication Services.",
+  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Technology</b> (+4,2 %). 3 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Technology, Real Estate, Communication Services.",
   "sectors": [
     {
       "name": "Technology",
       "etf": "XLK",
-      "week": -1.16,
-      "month": -6.12
+      "week": 4.21,
+      "month": 0.08
     },
     {
       "name": "Industrials",
       "etf": "XLI",
-      "week": -3.75,
-      "month": -4.53
+      "week": -1.67,
+      "month": -1.09
     },
     {
       "name": "Utilities",
       "etf": "XLU",
-      "week": -3.85,
-      "month": -5.13
+      "week": -1.57,
+      "month": -2.29
     },
     {
       "name": "Financials",
       "etf": "XLF",
-      "week": -5.68,
-      "month": -9.48
+      "week": -2.66,
+      "month": -6.06
     },
     {
       "name": "Materials",
       "etf": "XLB",
-      "week": -6.42,
-      "month": -8.2
+      "week": -5.2,
+      "month": -5.55
     },
     {
       "name": "Consumer Discretionary",
       "etf": "XLY",
-      "week": -3.33,
-      "month": -5.26
+      "week": -0.39,
+      "month": -1.94
     },
     {
       "name": "Consumer Staples",
       "etf": "XLP",
-      "week": -4.51,
-      "month": -5.81
+      "week": -2.8,
+      "month": -4.17
     },
     {
       "name": "Real Estate",
       "etf": "XLRE",
-      "week": -0.27,
-      "month": -1.82
+      "week": 0.45,
+      "month": 0.48
     },
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": -2.8,
-      "month": -0.23
+      "week": 0.12,
+      "month": 4.34
     },
     {
       "name": "Health Care",
       "etf": "XLV",
-      "week": -4.56,
-      "month": -7.44
+      "week": -2.46,
+      "month": -4.26
     },
     {
       "name": "Energy",
       "etf": "XLE",
-      "week": -8.51,
-      "month": -11.36
+      "week": -6.37,
+      "month": -8.43
     }
   ],
   "topN": 3,
   "deep": [
     {
-      "name": "Real Estate",
-      "etf": "XLRE",
-      "week": -0.27,
-      "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
-      "leaders": [
-        {
-          "t": "XXI",
-          "n": "Twenty One Capital, Inc.",
-          "p": 4.2,
-          "w": 14.44,
-          "m": -9.29,
-          "rsi": 47.6,
-          "a": false,
-          "mc": 2736310777.123288
-        },
-        {
-          "t": "GGAL",
-          "n": "Grupo Financiero Galicia S.A.",
-          "p": 29.65,
-          "w": 9.57,
-          "m": 1.09,
-          "rsi": 54.4,
-          "a": false,
-          "mc": 5191131040.11144
-        },
-        {
-          "t": "BBAR",
-          "n": "Banco BBVA Argentina S.A.",
-          "p": 9.33,
-          "w": 7.86,
-          "m": -10.55,
-          "rsi": 46.5,
-          "a": false,
-          "mc": 2068723688.763495
-        },
-        {
-          "t": "AMT",
-          "n": "American Tower Corporation (REIT)",
-          "p": 195.61,
-          "w": 5.35,
-          "m": 1.0,
-          "rsi": 64.1,
-          "a": true,
-          "mc": 90716787399.14415
-        },
-        {
-          "t": "IRM",
-          "n": "Iron Mountain Incorporated (Delaware)",
-          "p": 109.66,
-          "w": 4.84,
-          "m": -2.43,
-          "rsi": 54.8,
-          "a": true,
-          "mc": 32660451866.72911
-        }
-      ],
-      "follow": [
-        {
-          "t": "AMT",
-          "n": "American Tower Corporation (REIT)",
-          "p": 195.61,
-          "w": 5.35,
-          "m": 1.0,
-          "rsi": 64.1,
-          "a": true,
-          "mc": 90716787399.14415
-        },
-        {
-          "t": "IRM",
-          "n": "Iron Mountain Incorporated (Delaware)",
-          "p": 109.66,
-          "w": 4.84,
-          "m": -2.43,
-          "rsi": 54.8,
-          "a": true,
-          "mc": 32660451866.72911
-        },
-        {
-          "t": "SLDE",
-          "n": "Slide Insurance Holdings, Inc.",
-          "p": 26,
-          "w": 4.38,
-          "m": -0.61,
-          "rsi": 56.2,
-          "a": true,
-          "mc": 3048464798.747554
-        },
-        {
-          "t": "VNO",
-          "n": "Vornado Realty Trust",
-          "p": 36.51,
-          "w": 4.25,
-          "m": 6.04,
-          "rsi": 56.8,
-          "a": true,
-          "mc": 6827616517.682099
-        },
-        {
-          "t": "CCI",
-          "n": "Crown Castle Inc.",
-          "p": 87.78,
-          "w": 3.54,
-          "m": -4.12,
-          "rsi": 58.9,
-          "a": true,
-          "mc": 37348739573.50123
-        }
-      ]
-    },
-    {
       "name": "Technology",
       "etf": "XLK",
-      "week": -1.16,
+      "week": 4.21,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
           "t": "IQMX",
           "n": "IQM Quantum Computers Oyj",
-          "p": 12.84,
-          "w": 50.88,
-          "m": 91.36,
-          "rsi": 78.6,
+          "p": 13.43,
+          "w": 60.65,
+          "m": 107.57,
+          "rsi": 80.4,
           "a": true,
-          "mc": 3244671208
+          "mc": 3387120176
         },
         {
           "t": "CBRS",
           "n": "Cerebras Systems Inc.",
-          "p": 127.61,
-          "w": 33.71,
-          "m": 24.44,
-          "rsi": 59.5,
+          "p": 141.5,
+          "w": 36.25,
+          "m": 38.37,
+          "rsi": 64.3,
           "a": true,
-          "mc": 29259423566.10186
+          "mc": 32444231705.877285
         },
         {
           "t": "LSCC",
           "n": "Lattice Semiconductor Corporation",
-          "p": 170.5,
-          "w": 25.71,
-          "m": 61.5,
-          "rsi": 75.0,
+          "p": 181.36,
+          "w": 32.05,
+          "m": 64.99,
+          "rsi": 78.0,
           "a": true,
-          "mc": 24249480989.853043
+          "mc": 25794051637.272964
         },
         {
-          "t": "MU",
-          "n": "Micron Technology, Inc.",
-          "p": 801.79,
-          "w": 20.63,
-          "m": 9.21,
-          "rsi": 55.7,
+          "t": "SITM",
+          "n": "SiTime Corporation",
+          "p": 176.8,
+          "w": 27.19,
+          "m": 23.55,
+          "rsi": 61.5,
           "a": true,
-          "mc": 1027040346875.9333
+          "mc": 16023242449.528473
         },
         {
-          "t": "CLS",
-          "n": "Celestica, Inc.",
-          "p": 230.11,
-          "w": 20.48,
-          "m": 0.31,
-          "rsi": 52.8,
-          "a": false,
-          "mc": 29019587888.64017
+          "t": "ALAB",
+          "n": "Astera Labs, Inc.",
+          "p": 237.81,
+          "w": 25.93,
+          "m": 14.54,
+          "rsi": 57.4,
+          "a": true,
+          "mc": 41564925745.621864
         }
       ],
       "follow": [
         {
-          "t": "KEYS",
-          "n": "Keysight Technologies Inc.",
-          "p": 314.82,
-          "w": 7.88,
-          "m": 10.53,
+          "t": "ZETA",
+          "n": "Zeta Global Holdings Corp.",
+          "p": 37.58,
+          "w": 8.68,
+          "m": 6.49,
+          "rsi": 61.2,
+          "a": true,
+          "mc": 9881492718.906178
+        },
+        {
+          "t": "TEM",
+          "n": "Tempus AI, Inc.",
+          "p": 65.79,
+          "w": 8.38,
+          "m": -1.98,
+          "rsi": 55.5,
+          "a": true,
+          "mc": 12945693855.336647
+        },
+        {
+          "t": "NLST",
+          "n": "Netlist, Inc.",
+          "p": 5.41,
+          "w": 8.2,
+          "m": 29.12,
+          "rsi": 53.5,
+          "a": true,
+          "mc": 2099305130.2006142
+        },
+        {
+          "t": "SNAP",
+          "n": "Snap Inc.",
+          "p": 5.58,
+          "w": 8.14,
+          "m": 8.98,
+          "rsi": 54.5,
+          "a": true,
+          "mc": 9634297681.254238
+        },
+        {
+          "t": "NTCT",
+          "n": "NetScout Systems, Inc.",
+          "p": 38.68,
+          "w": 7.24,
+          "m": 21.6,
+          "rsi": 65.1,
+          "a": true,
+          "mc": 2748894392.3423867
+        }
+      ]
+    },
+    {
+      "name": "Real Estate",
+      "etf": "XLRE",
+      "week": 0.45,
+      "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
+      "leaders": [
+        {
+          "t": "XXI",
+          "n": "Twenty One Capital, Inc.",
+          "p": 4.9,
+          "w": 29.29,
+          "m": 7.69,
+          "rsi": 58.6,
+          "a": true,
+          "mc": 3192362345.666667
+        },
+        {
+          "t": "GGAL",
+          "n": "Grupo Financiero Galicia S.A.",
+          "p": 30.8,
+          "w": 15.27,
+          "m": 8.66,
+          "rsi": 59.2,
+          "a": false,
+          "mc": 5138638667.414914
+        },
+        {
+          "t": "LMND",
+          "n": "Lemonade, Inc.",
+          "p": 40.91,
+          "w": 12.36,
+          "m": -8.89,
+          "rsi": 54.1,
+          "a": false,
+          "mc": 3187756872.789539
+        },
+        {
+          "t": "AFRM",
+          "n": "Affirm Holdings, Inc.",
+          "p": 68.5,
+          "w": 11.47,
+          "m": 9.79,
+          "rsi": 58.2,
+          "a": true,
+          "mc": 23222511054.82237
+        },
+        {
+          "t": "IRM",
+          "n": "Iron Mountain Incorporated (Delaware)",
+          "p": 111.31,
+          "w": 5.56,
+          "m": -1.59,
           "rsi": 57.6,
           "a": true,
-          "mc": 53487913489.04689
+          "mc": 33151878129.146545
+        }
+      ],
+      "follow": [
+        {
+          "t": "IRM",
+          "n": "Iron Mountain Incorporated (Delaware)",
+          "p": 111.31,
+          "w": 5.56,
+          "m": -1.59,
+          "rsi": 57.6,
+          "a": true,
+          "mc": 33151878129.146545
         },
         {
-          "t": "LOAR",
-          "n": "Loar Holdings Inc.",
-          "p": 77.53,
-          "w": 7.7,
-          "m": 3.48,
-          "rsi": 65.8,
+          "t": "FIGR",
+          "n": "Figure Technology Solutions, Inc.",
+          "p": 26.8,
+          "w": 4.12,
+          "m": 5.0,
+          "rsi": 53.3,
           "a": true,
-          "mc": 7263821826.348434
+          "mc": 6044428983.493833
         },
         {
-          "t": "MPWR",
-          "n": "Monolithic Power Systems, Inc.",
-          "p": 1382.66,
-          "w": 7.06,
-          "m": 4.77,
-          "rsi": 53.9,
+          "t": "IRT",
+          "n": "Independence Realty Trust, Inc.",
+          "p": 15.27,
+          "w": 3.46,
+          "m": 2.83,
+          "rsi": 59.2,
           "a": true,
-          "mc": 67429562718.01131
+          "mc": 3692459743.438195
         },
         {
-          "t": "ANET",
-          "n": "Arista Networks, Inc.",
-          "p": 204.11,
-          "w": 6.1,
-          "m": 8.03,
-          "rsi": 59.3,
+          "t": "VNO",
+          "n": "Vornado Realty Trust",
+          "p": 37.26,
+          "w": 3.21,
+          "m": 8.13,
+          "rsi": 60.5,
           "a": true,
-          "mc": 257873046599.08868
+          "mc": 6967870975.848808
         },
         {
-          "t": "VIAV",
-          "n": "Viavi Solutions Inc.",
-          "p": 33.27,
-          "w": 5.62,
-          "m": 15.16,
-          "rsi": 55.3,
+          "t": "AMT",
+          "n": "American Tower Corporation (REIT)",
+          "p": 196.13,
+          "w": 3.01,
+          "m": 3.51,
+          "rsi": 64.7,
           "a": true,
-          "mc": 8181829062.679211
+          "mc": 90957945306.64996
         }
       ]
     },
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": -2.8,
+      "week": 0.12,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
           "t": "SPCX",
           "n": "Space Exploration Technologies Corp",
-          "p": 147.21,
-          "w": 10.92,
-          "m": 6.29,
-          "rsi": 57.4,
+          "p": 152.41,
+          "w": 9.97,
+          "m": 10.0,
+          "rsi": 61.5,
           "a": true,
-          "mc": 1999268358810.4822
-        },
-        {
-          "t": "LUMN",
-          "n": "Lumen Technologies, Inc.",
-          "p": 4.75,
-          "w": 9.7,
-          "m": 18.45,
-          "rsi": 58.9,
-          "a": true,
-          "mc": 4897452962.973594
+          "mc": 2069889983447.3247
         },
         {
           "t": "VOD",
           "n": "Vodafone Group Plc",
-          "p": 15.35,
-          "w": 7.95,
-          "m": -1.29,
-          "rsi": 61.5,
+          "p": 15.71,
+          "w": 8.05,
+          "m": 3.29,
+          "rsi": 65.8,
           "a": true,
-          "mc": 35775751671.948006
+          "mc": 35536132151.40381
         },
         {
           "t": "IRDM",
@@ -336,29 +326,39 @@
           "m": 6.88,
           "rsi": 65.3,
           "a": true,
-          "mc": 5144439849.90601
+          "mc": 5144439736
         },
         {
-          "t": "TIGO",
-          "n": "Millicom International Cellular S.A.",
-          "p": 84.4,
-          "w": 3.13,
-          "m": 5.0,
-          "rsi": 54.6,
+          "t": "LUMN",
+          "n": "Lumen Technologies, Inc.",
+          "p": 4.83,
+          "w": 4.66,
+          "m": 19.26,
+          "rsi": 60.2,
           "a": true,
-          "mc": 14140446054.666992
+          "mc": 4979936359.970527
+        },
+        {
+          "t": "TKC",
+          "n": "Turkcell Iletisim Hizmetleri AS",
+          "p": 4.02,
+          "w": 3.88,
+          "m": -16.25,
+          "rsi": 38.9,
+          "a": false,
+          "mc": 3317022604.8506002
         }
       ],
       "follow": [
         {
           "t": "VOD",
           "n": "Vodafone Group Plc",
-          "p": 15.35,
-          "w": 7.95,
-          "m": -1.29,
-          "rsi": 61.5,
+          "p": 15.71,
+          "w": 8.05,
+          "m": 3.29,
+          "rsi": 65.8,
           "a": true,
-          "mc": 35775751671.948006
+          "mc": 35536132151.40381
         },
         {
           "t": "IRDM",
@@ -368,17 +368,37 @@
           "m": 6.88,
           "rsi": 65.3,
           "a": true,
-          "mc": 5144439849.90601
+          "mc": 5144439736
+        },
+        {
+          "t": "LUMN",
+          "n": "Lumen Technologies, Inc.",
+          "p": 4.83,
+          "w": 4.66,
+          "m": 19.26,
+          "rsi": 60.2,
+          "a": true,
+          "mc": 4979936359.970527
         },
         {
           "t": "TIGO",
           "n": "Millicom International Cellular S.A.",
-          "p": 84.4,
-          "w": 3.13,
-          "m": 5.0,
+          "p": 84.42,
+          "w": 3.46,
+          "m": 1.96,
           "rsi": 54.6,
           "a": true,
-          "mc": 14140446054.666992
+          "mc": 14143797336.7109
+        },
+        {
+          "t": "VIV",
+          "n": "Telefonica Brasil S.A.",
+          "p": 12.4,
+          "w": 2.31,
+          "m": 2.14,
+          "rsi": 54.8,
+          "a": true,
+          "mc": 19262327308.085102
         }
       ]
     }
