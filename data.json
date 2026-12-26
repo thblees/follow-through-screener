@@ -1,73 +1,73 @@
 {
-  "stand": "25.12.2026 (täglich nach US-Schluss)",
+  "stand": "26.12.2026 (täglich nach US-Schluss)",
   "quelle": "TradingView (auto)",
-  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Communication Services</b> (+7,7 %). 11 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Communication Services, Energy, Industrials.",
+  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Communication Services</b> (+5,6 %). 11 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Communication Services, Energy, Industrials.",
   "sectors": [
     {
       "name": "Technology",
       "etf": "XLK",
-      "week": 4.38,
-      "month": 5.76
+      "week": 1.6,
+      "month": 11.07
     },
     {
       "name": "Industrials",
       "etf": "XLI",
-      "week": 5.24,
-      "month": 5.35
+      "week": 3.5,
+      "month": 7.09
     },
     {
       "name": "Utilities",
       "etf": "XLU",
-      "week": 3.9,
-      "month": 1.35
+      "week": 2.08,
+      "month": 0.9
     },
     {
       "name": "Financials",
       "etf": "XLF",
-      "week": 5.13,
-      "month": 1.06
+      "week": 3.09,
+      "month": 1.08
     },
     {
       "name": "Materials",
       "etf": "XLB",
-      "week": 3.5,
-      "month": 0.59
+      "week": 2.54,
+      "month": 0.0
     },
     {
       "name": "Consumer Discretionary",
       "etf": "XLY",
-      "week": 4.47,
-      "month": 2.29
+      "week": 2.91,
+      "month": 2.72
     },
     {
       "name": "Consumer Staples",
       "etf": "XLP",
-      "week": 2.25,
-      "month": -1.94
+      "week": 0.59,
+      "month": -3.44
     },
     {
       "name": "Real Estate",
       "etf": "XLRE",
-      "week": 3.74,
-      "month": 5.76
+      "week": 2.08,
+      "month": 3.84
     },
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": 7.73,
-      "month": 14.31
+      "week": 5.63,
+      "month": 15.15
     },
     {
       "name": "Health Care",
       "etf": "XLV",
-      "week": 2.64,
-      "month": 1.02
+      "week": 1.83,
+      "month": -1.51
     },
     {
       "name": "Energy",
       "etf": "XLE",
-      "week": 7.2,
-      "month": 3.31
+      "week": 4.83,
+      "month": 3.5
     }
   ],
   "topN": 3,
@@ -75,7 +75,7 @@
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": 7.73,
+      "week": 5.63,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
@@ -86,7 +86,7 @@
           "m": 10.35,
           "rsi": 47.7,
           "a": false,
-          "mc": 11141531819
+          "mc": 11135051942
         },
         {
           "t": "TMUS",
@@ -96,7 +96,7 @@
           "m": 3.49,
           "rsi": 62.5,
           "a": true,
-          "mc": 179525512842
+          "mc": 183137636230
         },
         {
           "t": "T",
@@ -106,7 +106,7 @@
           "m": 8.69,
           "rsi": 71.7,
           "a": true,
-          "mc": 162887934497
+          "mc": 164639419184
         },
         {
           "t": "VZ",
@@ -116,7 +116,7 @@
           "m": 9.59,
           "rsi": 73.0,
           "a": true,
-          "mc": 210794264161
+          "mc": 212576442628
         },
         {
           "t": "LUMN",
@@ -126,7 +126,7 @@
           "m": 36.42,
           "rsi": 63.5,
           "a": true,
-          "mc": 5526389142
+          "mc": 5387198138
         }
       ],
       "follow": [
@@ -138,7 +138,7 @@
           "m": 36.42,
           "rsi": 63.5,
           "a": true,
-          "mc": 5526389142
+          "mc": 5387198138
         },
         {
           "t": "TU",
@@ -148,7 +148,7 @@
           "m": -4.1,
           "rsi": 55.2,
           "a": true,
-          "mc": 15868973131.8324
+          "mc": 16013774702.6712
         },
         {
           "t": "SPCX",
@@ -158,14 +158,14 @@
           "m": 17.63,
           "rsi": 62.2,
           "a": true,
-          "mc": 2103842597546.9998
+          "mc": 2107101920161
         }
       ]
     },
     {
       "name": "Energy",
       "etf": "XLE",
-      "week": 7.2,
+      "week": 4.83,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
@@ -176,7 +176,7 @@
           "m": 7.56,
           "rsi": 52.9,
           "a": false,
-          "mc": 2057671922.9999998
+          "mc": 2064986091.0000002
         },
         {
           "t": "PTEN",
@@ -186,7 +186,7 @@
           "m": 16.0,
           "rsi": 57.2,
           "a": true,
-          "mc": 4184989518.9999995
+          "mc": 4181195606
         },
         {
           "t": "CRGY",
@@ -196,7 +196,7 @@
           "m": -2.88,
           "rsi": 46.0,
           "a": false,
-          "mc": 4190770754.9999995
+          "mc": 4279486683
         },
         {
           "t": "PBF",
@@ -206,7 +206,7 @@
           "m": 2.25,
           "rsi": 48.8,
           "a": false,
-          "mc": 7501533707
+          "mc": 7391127384
         },
         {
           "t": "DVN",
@@ -216,7 +216,7 @@
           "m": 6.06,
           "rsi": 54.3,
           "a": false,
-          "mc": 48848152739
+          "mc": 49680143608
         }
       ],
       "follow": [
@@ -228,7 +228,7 @@
           "m": 0.86,
           "rsi": 52.7,
           "a": true,
-          "mc": 75890528636
+          "mc": 76590485460
         },
         {
           "t": "COP",
@@ -238,7 +238,7 @@
           "m": 2.63,
           "rsi": 54.5,
           "a": true,
-          "mc": 160052677889
+          "mc": 161081321573
         },
         {
           "t": "VLO",
@@ -248,7 +248,7 @@
           "m": 11.65,
           "rsi": 57.4,
           "a": true,
-          "mc": 102431453444
+          "mc": 101937822610
         },
         {
           "t": "SHEL",
@@ -258,7 +258,7 @@
           "m": 4.89,
           "rsi": 55.5,
           "a": true,
-          "mc": 272995205641.64087
+          "mc": 274718483367.52847
         },
         {
           "t": "CVX",
@@ -268,14 +268,14 @@
           "m": 1.3,
           "rsi": 53.4,
           "a": true,
-          "mc": 409790410034
+          "mc": 412207870243
         }
       ]
     },
     {
       "name": "Industrials",
       "etf": "XLI",
-      "week": 5.24,
+      "week": 3.5,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
@@ -286,7 +286,7 @@
           "m": 206.35,
           "rsi": 75.8,
           "a": true,
-          "mc": 3519986763
+          "mc": 4323725302
         },
         {
           "t": "USAR",
@@ -296,7 +296,7 @@
           "m": -11.54,
           "rsi": 46.0,
           "a": false,
-          "mc": 2184362152
+          "mc": 2624936432
         },
         {
           "t": "XE",
@@ -306,7 +306,7 @@
           "m": 12.21,
           "rsi": 60.2,
           "a": true,
-          "mc": 4066122856
+          "mc": 4366715255
         },
         {
           "t": "HSAI",
@@ -316,7 +316,7 @@
           "m": 43.31,
           "rsi": 69.9,
           "a": true,
-          "mc": 2764409179.79106
+          "mc": 2898436113.0475793
         },
         {
           "t": "DAN",
@@ -326,7 +326,7 @@
           "m": -3.77,
           "rsi": 55.5,
           "a": false,
-          "mc": 2141693175
+          "mc": 2189481577
         }
       ],
       "follow": [
@@ -338,7 +338,7 @@
           "m": 20.01,
           "rsi": 66.3,
           "a": true,
-          "mc": 16121561798
+          "mc": 16228131247
         },
         {
           "t": "RELY",
@@ -358,7 +358,7 @@
           "m": 4.43,
           "rsi": 57.4,
           "a": true,
-          "mc": 24425304880
+          "mc": 24897331924
         },
         {
           "t": "ROL",
@@ -368,7 +368,7 @@
           "m": 1.34,
           "rsi": 59.8,
           "a": true,
-          "mc": 18309134169
+          "mc": 18486010415
         },
         {
           "t": "ENB",
@@ -378,7 +378,7 @@
           "m": 8.29,
           "rsi": 62.5,
           "a": true,
-          "mc": 109040651155.50279
+          "mc": 109632147087.699
         }
       ]
     }
