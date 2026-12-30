@@ -1,73 +1,73 @@
 {
-  "stand": "29.12.2026 (täglich nach US-Schluss)",
+  "stand": "30.12.2026 (täglich nach US-Schluss)",
   "quelle": "TradingView (auto)",
-  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Energy</b> (+3,9 %). 10 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Energy, Real Estate, Materials.",
+  "insight": "<b>Auto-Überblick:</b> Stärkster Sektor der Woche: <b>Energy</b> (+2,7 %). 11 von 11 Sektoren positiv. Top-Sektoren für die Rotation: Energy, Materials, Industrials.",
   "sectors": [
     {
       "name": "Technology",
       "etf": "XLK",
-      "week": -0.89,
-      "month": 5.24
+      "week": 0.79,
+      "month": 4.58
     },
     {
       "name": "Industrials",
       "etf": "XLI",
-      "week": 2.32,
-      "month": 2.68
+      "week": 1.92,
+      "month": 2.36
     },
     {
       "name": "Utilities",
       "etf": "XLU",
-      "week": 2.39,
-      "month": -0.16
+      "week": 1.32,
+      "month": -0.25
     },
     {
       "name": "Financials",
       "etf": "XLF",
-      "week": 2.17,
-      "month": -1.77
+      "week": 1.36,
+      "month": -1.79
     },
     {
       "name": "Materials",
       "etf": "XLB",
-      "week": 2.74,
-      "month": -3.63
+      "week": 2.06,
+      "month": -3.42
     },
     {
       "name": "Consumer Discretionary",
       "etf": "XLY",
-      "week": 0.35,
-      "month": -0.34
+      "week": 0.4,
+      "month": -0.42
     },
     {
       "name": "Consumer Staples",
       "etf": "XLP",
-      "week": 1.46,
-      "month": -2.96
+      "week": 1.08,
+      "month": -3.01
     },
     {
       "name": "Real Estate",
       "etf": "XLRE",
-      "week": 3.2,
-      "month": 2.65
+      "week": 1.61,
+      "month": 1.94
     },
     {
       "name": "Communication Services",
       "etf": "XLC",
-      "week": 1.45,
-      "month": 9.32
+      "week": 0.37,
+      "month": 8.4
     },
     {
       "name": "Health Care",
       "etf": "XLV",
-      "week": 2.42,
-      "month": -1.03
+      "week": 0.96,
+      "month": -0.83
     },
     {
       "name": "Energy",
       "etf": "XLE",
-      "week": 3.94,
-      "month": 1.17
+      "week": 2.67,
+      "month": 2.48
     }
   ],
   "topN": 3,
@@ -75,330 +75,330 @@
     {
       "name": "Energy",
       "etf": "XLE",
-      "week": 3.94,
+      "week": 2.67,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
-          "t": "BTU",
-          "n": "Peabody Energy Corporation",
-          "p": 17.14,
-          "w": 8.28,
-          "m": 0.94,
-          "rsi": 54.5,
-          "a": false,
-          "mc": 2064986091.0000002
+          "t": "WTTR",
+          "n": "Select Water Solutions, Inc.",
+          "p": 16.87,
+          "w": 7.86,
+          "m": 8.7,
+          "rsi": 56.6,
+          "a": true,
+          "mc": 2287939740
         },
         {
-          "t": "GLNG",
-          "n": "Golar LNG Limited",
-          "p": 47.2,
-          "w": 6.57,
-          "m": 16.46,
-          "rsi": 68.6,
+          "t": "PBF",
+          "n": "PBF Energy Inc.",
+          "p": 64.79,
+          "w": 6.37,
+          "m": 10.75,
+          "rsi": 57.7,
           "a": true,
-          "mc": 4704768117
+          "mc": 7431164903
+        },
+        {
+          "t": "PTEN",
+          "n": "Patterson-UTI Energy, Inc.",
+          "p": 11.22,
+          "w": 5.95,
+          "m": 9.68,
+          "rsi": 59.2,
+          "a": true,
+          "mc": 4241902560.0000005
+        },
+        {
+          "t": "CNR",
+          "n": "Core Natural Resources, Inc.",
+          "p": 81.14,
+          "w": 5.55,
+          "m": -4.42,
+          "rsi": 54.9,
+          "a": true,
+          "mc": 3902038705
         },
         {
           "t": "MUR",
           "n": "Murphy Oil Corporation",
-          "p": 29.79,
-          "w": 6.28,
-          "m": -10.16,
-          "rsi": 43.6,
+          "p": 30.43,
+          "w": 5.15,
+          "m": -8.23,
+          "rsi": 47.9,
           "a": false,
-          "mc": 4213970993
-        },
-        {
-          "t": "CVX",
-          "n": "Chevron Corporation",
-          "p": 213.21,
-          "w": 5.78,
-          "m": 0.03,
-          "rsi": 57.6,
-          "a": true,
-          "mc": 412207870243
-        },
-        {
-          "t": "PTEN",
-          "n": "Patterson-UTI Energy, Inc.",
-          "p": 11.18,
-          "w": 5.57,
-          "m": 9.29,
-          "rsi": 58.8,
-          "a": true,
-          "mc": 4181195606
+          "mc": 4271323660
         }
       ],
       "follow": [
-        {
-          "t": "CVX",
-          "n": "Chevron Corporation",
-          "p": 213.21,
-          "w": 5.78,
-          "m": 0.03,
-          "rsi": 57.6,
-          "a": true,
-          "mc": 412207870243
-        },
-        {
-          "t": "PTEN",
-          "n": "Patterson-UTI Energy, Inc.",
-          "p": 11.18,
-          "w": 5.57,
-          "m": 9.29,
-          "rsi": 58.8,
-          "a": true,
-          "mc": 4181195606
-        },
         {
           "t": "WTTR",
           "n": "Select Water Solutions, Inc.",
-          "p": 16.77,
-          "w": 5.34,
-          "m": 8.05,
-          "rsi": 55.8,
+          "p": 16.87,
+          "w": 7.86,
+          "m": 8.7,
+          "rsi": 56.6,
           "a": true,
-          "mc": 2278389646
+          "mc": 2287939740
         },
         {
-          "t": "COP",
-          "n": "ConocoPhillips",
-          "p": 137.63,
-          "w": 5.26,
-          "m": 0.92,
-          "rsi": 56.8,
+          "t": "PBF",
+          "n": "PBF Energy Inc.",
+          "p": 64.79,
+          "w": 6.37,
+          "m": 10.75,
+          "rsi": 57.7,
           "a": true,
-          "mc": 161081321573
+          "mc": 7431164903
         },
         {
-          "t": "EOG",
-          "n": "EOG Resources, Inc.",
-          "p": 148.39,
-          "w": 4.25,
-          "m": -1.34,
-          "rsi": 53.9,
+          "t": "PTEN",
+          "n": "Patterson-UTI Energy, Inc.",
+          "p": 11.22,
+          "w": 5.95,
+          "m": 9.68,
+          "rsi": 59.2,
           "a": true,
-          "mc": 76590485460
-        }
-      ]
-    },
-    {
-      "name": "Real Estate",
-      "etf": "XLRE",
-      "week": 3.2,
-      "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
-      "leaders": [
-        {
-          "t": "MSTR",
-          "n": "Strategy Inc",
-          "p": 63.6,
-          "w": 8.66,
-          "m": -24.69,
-          "rsi": 38.9,
-          "a": false,
-          "mc": 27833152670
+          "mc": 4241902560.0000005
         },
         {
-          "t": "CAR",
-          "n": "Avis Budget Group, Inc.",
-          "p": 145.27,
-          "w": 7.26,
-          "m": 2.05,
-          "rsi": 59.4,
+          "t": "CNR",
+          "n": "Core Natural Resources, Inc.",
+          "p": 81.14,
+          "w": 5.55,
+          "m": -4.42,
+          "rsi": 54.9,
           "a": true,
-          "mc": 5111970006
+          "mc": 3902038705
         },
         {
-          "t": "COLD",
-          "n": "Americold Realty Trust, Inc.",
-          "p": 16.15,
-          "w": 6.6,
-          "m": 0.12,
-          "rsi": 59.7,
+          "t": "CVX",
+          "n": "Chevron Corporation",
+          "p": 215.13,
+          "w": 4.42,
+          "m": 0.93,
+          "rsi": 59.8,
           "a": true,
-          "mc": 4531393981
-        },
-        {
-          "t": "BMNR",
-          "n": "BitMine Immersion Technologies, Inc.",
-          "p": 13.29,
-          "w": 6.07,
-          "m": -4.94,
-          "rsi": 47.2,
-          "a": false,
-          "mc": 8582378427
-        },
-        {
-          "t": "ARE",
-          "n": "Alexandria Real Estate Equities, Inc.",
-          "p": 40.66,
-          "w": 5.8,
-          "m": -6.21,
-          "rsi": 52.2,
-          "a": false,
-          "mc": 6994291458
-        }
-      ],
-      "follow": [
-        {
-          "t": "CAR",
-          "n": "Avis Budget Group, Inc.",
-          "p": 145.27,
-          "w": 7.26,
-          "m": 2.05,
-          "rsi": 59.4,
-          "a": true,
-          "mc": 5111970006
-        },
-        {
-          "t": "COLD",
-          "n": "Americold Realty Trust, Inc.",
-          "p": 16.15,
-          "w": 6.6,
-          "m": 0.12,
-          "rsi": 59.7,
-          "a": true,
-          "mc": 4531393981
-        },
-        {
-          "t": "REXR",
-          "n": "Rexford Industrial Realty, Inc.",
-          "p": 37.78,
-          "w": 5.32,
-          "m": 2.36,
-          "rsi": 61.5,
-          "a": true,
-          "mc": 7961473616
-        },
-        {
-          "t": "ALLY",
-          "n": "Ally Financial Inc.",
-          "p": 38.36,
-          "w": 5.01,
-          "m": -1.06,
-          "rsi": 59.7,
-          "a": true,
-          "mc": 11475677032
-        },
-        {
-          "t": "STAG",
-          "n": "Stag Industrial, Inc.",
-          "p": 37.95,
-          "w": 4.92,
-          "m": -0.11,
-          "rsi": 61.6,
-          "a": true,
-          "mc": 7309882227
+          "mc": 419047559111
         }
       ]
     },
     {
       "name": "Materials",
       "etf": "XLB",
-      "week": 2.74,
+      "week": 2.06,
       "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
       "leaders": [
         {
+          "t": "ALM",
+          "n": "Almonty Industries Inc.",
+          "p": 9.58,
+          "w": 15.56,
+          "m": 32.14,
+          "rsi": 66.5,
+          "a": true,
+          "mc": 2667308259
+        },
+        {
           "t": "MP",
           "n": "MP Materials Corp.",
-          "p": 42.09,
-          "w": 17.93,
-          "m": 15.02,
-          "rsi": 61.6,
+          "p": 42.77,
+          "w": 11.55,
+          "m": 16.87,
+          "rsi": 63.0,
           "a": true,
-          "mc": 7408817280
+          "mc": 7503299089
         },
         {
           "t": "CLF",
           "n": "Cleveland-Cliffs Inc.",
-          "p": 13.7,
-          "w": 15.03,
-          "m": 17.7,
-          "rsi": 65.7,
+          "p": 13.81,
+          "w": 11.37,
+          "m": 18.64,
+          "rsi": 66.4,
           "a": true,
-          "mc": 7788484499
+          "mc": 7817013856
         },
         {
-          "t": "ALM",
-          "n": "Almonty Industries Inc.",
-          "p": 9.36,
-          "w": 12.43,
-          "m": 29.1,
-          "rsi": 64.6,
-          "a": true,
-          "mc": 2664458777
+          "t": "SMDS",
+          "n": "DS Smith plc",
+          "p": 10.72,
+          "w": 9.28,
+          "m": 11.43,
+          "rsi": 71.1,
+          "a": false,
+          "mc": 2452031990
         },
         {
-          "t": "GPK",
-          "n": "Graphic Packaging Holding Company",
-          "p": 10.56,
-          "w": 6.24,
-          "m": -7.69,
-          "rsi": 50.2,
+          "t": "NUE",
+          "n": "Nucor Corporation",
+          "p": 283.85,
+          "w": 6.79,
+          "m": 12.41,
+          "rsi": 66.0,
           "a": true,
-          "mc": 3171124199
-        },
-        {
-          "t": "CMC",
-          "n": "Commercial Metals Company",
-          "p": 60.61,
-          "w": 5.91,
-          "m": 4.07,
-          "rsi": 56.8,
-          "a": true,
-          "mc": 6583628581
+          "mc": 62682942704
         }
       ],
       "follow": [
         {
-          "t": "GPK",
-          "n": "Graphic Packaging Holding Company",
-          "p": 10.56,
-          "w": 6.24,
-          "m": -7.69,
-          "rsi": 50.2,
+          "t": "NUE",
+          "n": "Nucor Corporation",
+          "p": 283.85,
+          "w": 6.79,
+          "m": 12.41,
+          "rsi": 66.0,
           "a": true,
-          "mc": 3171124199
+          "mc": 62682942704
         },
         {
-          "t": "CMC",
-          "n": "Commercial Metals Company",
-          "p": 60.61,
-          "w": 5.91,
-          "m": 4.07,
-          "rsi": 56.8,
+          "t": "GGB",
+          "n": "Gerdau S.A.",
+          "p": 4.49,
+          "w": 5.9,
+          "m": -6.26,
+          "rsi": 55.5,
           "a": true,
-          "mc": 6583628581
-        },
-        {
-          "t": "AMRZ",
-          "n": "Amrize Ltd",
-          "p": 45.67,
-          "w": 5.62,
-          "m": 4.36,
-          "rsi": 64.3,
-          "a": true,
-          "mc": 24918510730
+          "mc": 8066892177.3839
         },
         {
           "t": "TREX",
           "n": "Trex Company, Inc.",
-          "p": 51.32,
-          "w": 4.99,
-          "m": -4.34,
-          "rsi": 50.3,
+          "p": 51.09,
+          "w": 5.32,
+          "m": -4.77,
+          "rsi": 49.4,
           "a": true,
-          "mc": 5096781372
+          "mc": 5128761146
         },
         {
-          "t": "BALL",
-          "n": "Ball Corporation",
-          "p": 65.3,
-          "w": 4.88,
-          "m": -2.6,
-          "rsi": 55.2,
+          "t": "CMC",
+          "n": "Commercial Metals Company",
+          "p": 60.76,
+          "w": 4.79,
+          "m": 4.33,
+          "rsi": 57.2,
           "a": true,
-          "mc": 16861685281.999998
+          "mc": 6661664811
+        },
+        {
+          "t": "GPK",
+          "n": "Graphic Packaging Holding Company",
+          "p": 10.55,
+          "w": 4.46,
+          "m": -7.78,
+          "rsi": 50.1,
+          "a": true,
+          "mc": 3126710808
+        }
+      ]
+    },
+    {
+      "name": "Industrials",
+      "etf": "XLI",
+      "week": 1.92,
+      "note": "Leader = stärkste Wochengewinner (oft ausgereizt). Follow-Through = liquide Nachzügler über GD50 mit gesundem RSI (48–67).",
+      "leaders": [
+        {
+          "t": "USAR",
+          "n": "USA Rare Earth, Inc.",
+          "p": 7.24,
+          "w": 38.17,
+          "m": 4.62,
+          "rsi": 55.8,
+          "a": false,
+          "mc": 2969472891
+        },
+        {
+          "t": "INSW",
+          "n": "International Seaways, Inc.",
+          "p": 118.14,
+          "w": 12.82,
+          "m": 12.74,
+          "rsi": 68.3,
+          "a": true,
+          "mc": 5696659353
+        },
+        {
+          "t": "DHT",
+          "n": "DHT Holdings, Inc.",
+          "p": 25.42,
+          "w": 12.68,
+          "m": 15.28,
+          "rsi": 68.9,
+          "a": true,
+          "mc": 4338216964
+        },
+        {
+          "t": "FRO",
+          "n": "Frontline Plc",
+          "p": 54.23,
+          "w": 10.76,
+          "m": 11.77,
+          "rsi": 65.7,
+          "a": true,
+          "mc": 11596426597
+        },
+        {
+          "t": "CMBT",
+          "n": "CMB.TECH NV",
+          "p": 21.71,
+          "w": 8.23,
+          "m": 21.49,
+          "rsi": 72.7,
+          "a": true,
+          "mc": 6011408715.78676
+        }
+      ],
+      "follow": [
+        {
+          "t": "XE",
+          "n": "X-Energy, Inc.",
+          "p": 10.88,
+          "w": 7.51,
+          "m": 25.2,
+          "rsi": 60.6,
+          "a": true,
+          "mc": 4309846266
+        },
+        {
+          "t": "BWLP",
+          "n": "BW LPG Limited",
+          "p": 24.41,
+          "w": 7.06,
+          "m": 5.72,
+          "rsi": 60.8,
+          "a": true,
+          "mc": 3519185920.2639995
+        },
+        {
+          "t": "HAFN",
+          "n": "Hafnia Limited",
+          "p": 9.14,
+          "w": 6.78,
+          "m": 17.33,
+          "rsi": 66.9,
+          "a": true,
+          "mc": 4622279575.821879
+        },
+        {
+          "t": "SBLK",
+          "n": "Star Bulk Carriers Corp.",
+          "p": 29.79,
+          "w": 6.32,
+          "m": 6.51,
+          "rsi": 66.3,
+          "a": true,
+          "mc": 3340534414
+        },
+        {
+          "t": "NWL",
+          "n": "Newell Brands Inc.",
+          "p": 5.72,
+          "w": 5.93,
+          "m": -4.35,
+          "rsi": 52.2,
+          "a": true,
+          "mc": 2406900041
         }
       ]
     }
